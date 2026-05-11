@@ -1,0 +1,215 @@
+# 🌐 Personal Portfolio Website
+
+A modern and fully responsive personal portfolio website built using **HTML, CSS, and JavaScript**.  
+This portfolio showcases skills, education, internships, certifications, achievements, and contact information with a clean glassmorphism UI design.
+
+---
+
+# 🚀 Features
+
+- ✅ Fully Responsive Design
+- ✅ Modern Glassmorphism UI
+- ✅ Mobile Friendly Layout
+- ✅ Smooth Scroll Animations
+- ✅ Gradient Theme
+- ✅ Download Resume Button
+- ✅ GitHub & LinkedIn Integration
+- ✅ Animated Sections using Intersection Observer
+- ✅ Easy Deployment with GitHub Pages
+- ✅ Beginner Friendly Project Structure
+
+---
+
+# 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- Google Fonts
+
+---
+
+# 📂 Project Structure
+
+```bash
+portfolio/
+│
+├── index.html
+├── resume.pdf
+├── profile.jpg
+└── README.md
+```
+
+---
+
+# 📸 Portfolio Preview
+
+The portfolio contains:
+
+- Hero Section
+- About Me
+- Skills
+- Experience
+- Education
+- Certifications
+- Achievements
+- Contact Section
+
+---
+
+# ⚙️ Setup Instructions
+
+## 1️⃣ Clone Repository
+
+```bash
+git clone https://github.com/yourusername/portfolio.git
+```
+
+---
+
+## 2️⃣ Open Project Folder
+
+```bash
+cd portfolio
+```
+
+---
+
+## 3️⃣ Run Website
+
+Simply open:
+
+```bash
+index.html
+```
+
+in your browser.
+
+---
+
+# 🖼️ Add Your Profile Image
+
+Place your image in the project folder and rename it as:
+
+```bash
+profile.jpg
+```
+
+---
+
+# 📄 Add Resume
+
+Place your resume file in the root folder and rename it as:
+
+```bash
+resume.pdf
+```
+
+---
+
+# 🌍 Deploy Using GitHub Pages
+
+## Step 1
+
+Push your project to GitHub.
+
+---
+
+## Step 2
+
+Go to:
+
+```bash
+Repository → Settings → Pages
+```
+
+---
+
+## Step 3
+
+Under **Branch**, select:
+
+```bash
+main
+```
+
+and folder:
+
+```bash
+/root
+```
+
+Click **Save**.
+
+---
+
+## Step 4
+
+Your portfolio will be live at:
+
+```bash
+https://yourusername.github.io/portfolio/
+```
+
+---
+
+# 🎨 UI Highlights
+
+- Dark futuristic theme
+- Gradient buttons
+- Smooth hover animations
+- Responsive card layout
+- Modern typography
+- Glass effect components
+
+---
+
+# 📱 Responsive Design
+
+The website is optimized for:
+
+- Mobile Phones
+- Tablets
+- Laptops
+- Desktop Screens
+
+---
+
+# 📬 Contact
+
+## Author
+
+### Surakshan Thirumurugan
+
+- 📧 Email: surakshan178@gmail.com
+- 💼 LinkedIn: https://linkedin.com/in/surakshanthirumurugan
+- 🐙 GitHub: https://github.com/
+
+---
+
+# 📃 License
+
+This project is open-source and available under the MIT License.
+
+---
+
+# ⭐ Support
+
+If you like this project:
+
+- Give it a ⭐ on GitHub
+- Fork the repository
+- Share with others
+
+---
+
+# 🔥 Future Improvements
+
+- Add Projects Section
+- Add Dark/Light Toggle
+- Add Blog Section
+- Add Contact Form Backend
+- Add Typing Animation
+- Convert to ReactJS Portfolio
+
+---
